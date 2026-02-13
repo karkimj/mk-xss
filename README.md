@@ -1,2 +1,2 @@
 # mk-xss
-test
+<script>alert(POC);</script>
